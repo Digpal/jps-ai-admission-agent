@@ -1,0 +1,7 @@
+Jaintpur Public School local test document.
+
+This TXT file is sample data for local WordPress testing only.
+It is not official school policy.
+
+Sample topic: school library orientation for new parents.
+The library orientation is mentioned only in this local test file.

@@ -1,0 +1,11 @@
+.jps-agent-admin .jps-agent-filters {
+    display: flex;
+    gap: 8px;
+    margin: 16px 0;
+    flex-wrap: wrap;
+}
+.jps-agent-admin table form {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}

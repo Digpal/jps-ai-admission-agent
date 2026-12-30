@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "school_name": "Jaintpur Public School",
+    "website": "https://jaintpurpublicschool.com",
+    "knowledge_status": "Copied from public school website pages on 28 December 2026. An administrator must reconfirm before production use.",
+    "sample_data_policy": "This file contains verified public facts and clearly marked missing or conflicting items. It does not invent fees, dates, eligibility, or facilities."
+  },
+  "welcome": {
+    "en": "Namaste! Welcome to Jaintpur Public School. How can we help you with admissions?",
+    "hi": "नमस्ते! जैन्तपुर पब्लिक स्कूल में आपका स्वागत है। प्रवेश से संबंधित जानकारी के लिए हम आपकी क्या सहायता कर सकते हैं?"
+  },
+  "contact": {
+    "phones": ["7091193420", "7782845530"],
+    "email": "jaintpurpublicschool@gmail.com",
+    "address_en": "Power House Chowk, Jaintpur Colony, Maripur, Circuit House Road, near Bhawani Hospital, Shrirampuri, Maripur, Muzaffarpur, Bihar 842001",
+    "address_hi": "पावर हाउस चौक, जैन्तपुर कॉलोनी, मारीपुर, सर्किट हाउस रोड, भवानी अस्पताल के पास, श्रीरामपुरी, मारीपुर, मुजफ्फरपुर, बिहार 842001",
+    "admin_hours_en": "Administrative Office visiting hours: 09:00 AM to 01:00 PM",
+    "admin_hours_hi": "प्रशासनिक कार्यालय मिलने का समय: सुबह 09:00 से दोपहर 01:00 बजे तक",
+    "principal_hours_en": "Principal's Office visiting hours: 11:00 AM to 01:30 PM",
+    "principal_hours_hi": "प्राचार्य कार्यालय मिलने का समय: सुबह 11:00 से दोपहर 01:30 बजे तक",
+    "source": "https://jaintpurpublicschool.com/contact/ and homepage",
+    "notes_for_admin": [
+      "The mandatory disclosure page lists contact 7782845330, while the homepage and contact page list 7782845530. Confirm the correct second number before production."
+    ]
+  },
+  "school": {
+    "established": 1993,
+    "affiliation": "CBSE",
+    "affiliation_no": "330040",
+    "school_code": "65037",
+    "medium_en": "English",
+    "medium_hi": "अंग्रेज़ी",
+    "streams_en": "Science and Commerce at senior secondary level",
+    "streams_hi": "सीनियर सेकेंडरी स्तर पर साइंस और कॉमर्स स्ट्रीम",
+    "motto": "Come to Learn and Go to Serve",
+    "source": "https://jaintpurpublicschool.com/ and https://jaintpurpublicschool.com/mandatory-disclosure/"
+  },
+  "classes": {
+    "status": "verified_with_followup",
+    "answer_en": "The school website says admissions are open from Balvatika 1, 2, 3 to Class XI. The homepage also mentions a Nursery section, and senior secondary Science and Commerce streams. Please contact the school to confirm current class-wise seat availability.",
+    "answer_hi": "स्कूल की वेबसाइट के अनुसार प्रवेश बालवाटिका 1, 2, 3 से कक्षा XI तक खुला है। होमपेज पर नर्सरी सेक्शन का भी उल्लेख है, और सीनियर सेकेंडरी में साइंस तथा कॉमर्स स्ट्रीम हैं। वर्तमान कक्षावार सीट उपलब्धता की पुष्टि के लिए कृपया स्कूल से संपर्क करें।",
+    "source": "https://jaintpurpublicschool.com/admissions/admission-process/"
+  },
+  "admission_process": {
+    "status": "verified",
+    "answer_en": "According to the school admission process page: admissions are open for Balvatika 1, 2, 3 to Class XI. Applications are processed first-come, first-serve. No screening tests are conducted for parents. If applications exceed available seats, admission is done by lottery or random selection. Girl students are given priority for 50% of the seats. For Classes II to IX, an entrance test is held in Maths, Science and English. For Balvatika and Class I, admission is based on an oral test evaluated by the respective class teacher.",
+    "answer_hi": "स्कूल के प्रवेश प्रक्रिया पृष्ठ के अनुसार: प्रवेश बालवाटिका 1, 2, 3 से कक्षा XI तक खुला है। आवेदन पहले आओ-पहले पाओ आधार पर लिए जाते हैं। अभिभावकों की कोई स्क्रीनिंग परीक्षा नहीं होती। यदि आवेदन उपलब्ध सीटों से अधिक हों, तो प्रवेश लॉटरी या यादृच्छिक चयन से होता है। 50% सीटों पर छात्राओं को प्राथमिकता दी जाती है। कक्षा II से IX के लिए गणित, विज्ञान और अंग्रेज़ी की प्रवेश परीक्षा होती है। बालवाटिका और कक्षा I के लिए संबंधित कक्षा शिक्षक द्वारा मौखिक परीक्षा ली जाती है।",
+    "source": "https://jaintpurpublicschool.com/admissions/admission-process/"
+  },
+  "documents": {
+    "status": "verified",
+    "answer_en": "The admission requirements page lists: photocopy of birth certificate; original transfer certificate from CBSE/ICSE/State Board/Others if applicable; photocopy of previous class marksheet; student medical report; photocopy of Aadhaar card of the student and both parents; caste certificate if applicable; 4 passport-size photos of the student, 2 of the father and 2 of the mother. Admission follows RTE instructions of the Central/State Government and District Administration.",
+    "answer_hi": "प्रवेश आवश्यकता पृष्ठ के अनुसार ये दस्तावेज़ चाहिए: जन्म प्रमाण पत्र की छायाप्रति; यदि लागू हो तो CBSE/ICSE/राज्य बोर्ड/अन्य का मूल स्थानांतरण प्रमाण पत्र; पिछली कक्षा की अंकतालिका की छायाप्रति; छात्र का मेडिकल रिपोर्ट; छात्र और दोनों अभिभावकों के आधार कार्ड की छायाप्रति; यदि लागू हो तो जाति प्रमाण पत्र; छात्र के 4, पिता के 2 और माता के 2 पासपोर्ट साइज़ फोटो। प्रवेश RTE संबंधी केंद्र/राज्य सरकार और जिला प्रशासन के निर्देशों के अनुसार होता है।",
+    "source": "https://jaintpurpublicschool.com/admissions/admission-requirements/"
+  },
+  "facilities": {
+    "status": "verified",
+    "answer_en": "Public school pages mention a spacious campus, playground, science labs, maths lab, computer lab, library, sport room, computer education, CCTV coverage, a recovery room, internet facility, and boundary-wall security. The mandatory disclosure lists campus area 10096 square metres and 26 classrooms. Please contact the school if you need confirmation of any facility for the current session.",
+    "answer_hi": "स्कूल के सार्वजनिक पृष्ठों पर विशाल परिसर, खेल का मैदान, साइंस लैब, मैथ्स लैब, कंप्यूटर लैब, पुस्तकालय, स्पोर्ट रूम, कंप्यूटर शिक्षा, CCTV, रिकवरी रूम, इंटरनेट सुविधा और बाउंड्री वॉल सुरक्षा का उल्लेख है। अनिवार्य प्रकटीकरण में परिसर क्षेत्र 10096 वर्ग मीटर और 26 कक्षा-कक्ष दिए गए हैं। वर्तमान सत्र के लिए किसी सुविधा की पुष्टि हेतु कृपया स्कूल से संपर्क करें।",
+    "source": "https://jaintpurpublicschool.com/, school-at-a-glance, well-being, and mandatory-disclosure pages"
+  },
+  "rte": {
+    "status": "needs_admin_approval",
+    "answer_en": "The school says it follows RTE instructions and does not take capitation fee. Two public pages currently differ: the admission process page says 25% of seats in Class 1 are reserved under RTE, while the RTE information page says 25% of Nursery seats are reserved under RTE. Please contact the school office to confirm the current RTE class and documents.",
+    "answer_hi": "स्कूल RTE निर्देशों का पालन करने और कैपिटेशन फीस न लेने की बात कहता है। दो सार्वजनिक पृष्ठों पर अंतर है: प्रवेश प्रक्रिया पृष्ठ कक्षा 1 में 25% RTE सीटें बताता है, जबकि RTE पृष्ठ नर्सरी में 25% सीटें बताता है। वर्तमान RTE कक्षा और दस्तावेज़ों की पुष्टि के लिए कृपया स्कूल कार्यालय से संपर्क करें।",
+    "source": "admission-process and rte-information pages"
+  },
+  "missing": {
+    "fees": {
+      "status": "missing_needs_admin_approval",
+      "answer_en": "The public pages I can use do not show a confirmed current fee amount. I will not guess fees. Please contact the school office or ask the administrator to approve the official fee information.",
+      "answer_hi": "उपलब्ध सार्वजनिक पृष्ठों पर वर्तमान शुल्क की पुष्ट राशि नहीं मिली है। मैं शुल्क का अनुमान नहीं लगाऊँगा/लगाऊँगी। कृपया स्कूल कार्यालय से संपर्क करें या व्यवस्थापक से आधिकारिक शुल्क जानकारी स्वीकृत करवाएँ।"
+    },
+    "dates": {
+      "status": "missing_needs_admin_approval",
+      "answer_en": "Current admission start and end dates are not confirmed in the approved knowledge for this assistant. I will not invent dates. Please contact the school office.",
+      "answer_hi": "इस सहायक के लिए वर्तमान प्रवेश आरंभ और अंतिम तिथि पुष्ट नहीं है। मैं तिथियाँ नहीं गढ़ूँगा/गढ़ूँगी। कृपया स्कूल कार्यालय से संपर्क करें।"
+    },
+    "age_criteria": {
+      "status": "outdated_needs_admin_approval",
+      "answer_en": "The website publishes age criteria for academic year 2025-2026. That table may not apply to the current session. I will not treat it as current eligibility. Please contact the school to confirm age criteria.",
+      "answer_hi": "वेबसाइट पर आयु मानदंड शैक्षणिक वर्ष 2025-2026 के लिए प्रकाशित हैं। यह तालिका वर्तमान सत्र पर लागू न हो। मैं इसे वर्तमान पात्रता नहीं मानूँगा/मानूँगी। आयु मानदंड की पुष्टि के लिए कृपया स्कूल से संपर्क करें।",
+      "source": "https://jaintpurpublicschool.com/admissions/age-criteria/"
+    }
+  },
+  "fallback": {
+    "en": "I do not have verified information for that question. Please contact Jaintpur Public School on 7091193420 or 7782845530, or submit an admission enquiry.",
+    "hi": "इस प्रश्न के लिए मेरे पास पुष्ट जानकारी नहीं है। कृपया जैन्तपुर पब्लिक स्कूल से 7091193420 या 7782845530 पर संपर्क करें, या प्रवेश पूछताछ जमा करें।"
+  }
+}
